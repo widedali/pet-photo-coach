@@ -1,0 +1,3 @@
+Copy these two files here from your notebook outputs folder:
+  photo_scorer_int8.onnx   (or photo_scorer_onepass.onnx if notebook 2c said int8 is not safe)
+  photo_scorer_info.json
